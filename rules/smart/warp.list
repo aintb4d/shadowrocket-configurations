@@ -446,6 +446,7 @@ IP-CIDR,2402:2a80::/32,no-resolve
 IP-CIDR,2606:1f80::/32,no-resolve
 IP-CIDR,2606:ec80:10::/44,no-resolve
 IP-CIDR,2606:ec80:50::/44,no-resolve
+IP-CIDR,2606:ec80:60::/44,no-resolve
 IP-CIDR,2620:0:1c00::/40,no-resolve
 IP-CIDR,2620:10d:c090::/44,no-resolve
 IP-CIDR,2803:6080::/29,no-resolve
